@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ultra Fast Files Share</string>
+    <string name="transfer_channel_name">File transfers</string>
+    <string name="transfer_channel_desc">Shows progress while a transfer is running</string>
+</resources>

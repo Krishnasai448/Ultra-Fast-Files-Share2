@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher foreground (108dp adaptive canvas): a phone outline with a lightning bolt,
+     drawn inside the safe zone so OEM masks never clip the artwork. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Phone body (stroke only) -->
+    <path
+        android:pathData="M38,24 h32 a6,6 0 0,1 6,6 v48 a6,6 0 0,1 -6,6 H38 a6,6 0 0,1 -6,-6 V30 a6,6 0 0,1 6,-6 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.5"
+        android:fillColor="#00000000" />
+    <!-- Lightning bolt -->
+    <path
+        android:pathData="M58,35 L43,58 h9.5 L50,73 L66,49 h-10.5 Z"
+        android:fillColor="#FFFFFFFF" />
+    <!-- Speed ticks on the left -->
+    <path
+        android:pathData="M20,42 h7 v4 h-7 Z M17,52 h10 v4 h-10 Z M20,62 h7 v4 h-7 Z"
+        android:fillColor="#FFFFFFFF" />
+    <!-- Speed ticks on the right -->
+    <path
+        android:pathData="M81,42 h7 v4 h-7 Z M78,52 h10 v4 h-10 Z M81,62 h7 v4 h-7 Z"
+        android:fillColor="#FFFFFFFF" />
+</vector>
